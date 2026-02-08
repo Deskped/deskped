@@ -1,0 +1,6 @@
+{
+  "pack": {
+    "pack_format": 15,
+    "description": "It's API for server. Optimizes the DESKPED website, provides communication with it, and also serves as two-factor authentication for DESKPED community members."
+  }
+}
